@@ -1,0 +1,26 @@
+/* Soulnest Inspired Palette */
+:root {
+  /* Backgrounds */
+  --bg-primary: #F7F5F0;     /* Soft Beige/Cream */
+  --bg-secondary: #EBE6DF;   /* Deeper Beige for contrast */
+  --bg-dark: #2A3631;        /* Deep Forest Green/Charcoal for Gym sections */
+  
+  /* Text */
+  --text-primary: #2A3631;   /* Deep Forest Green */
+  --text-secondary: #5C6E65; /* Muted Green/Gray */
+  --text-light: #F7F5F0;     /* For dark sections */
+  --text-light-muted: #C0CCC6;
+  
+  /* Accents */
+  --accent-sage: #8DA399;    /* Soft Sage Green (Yoga vibe) */
+  --accent-terracotta: #D38B6B; /* Warm Terracotta (Gym/Energy vibe) */
+  --accent-gold: #C9A77C;    /* Premium Gold */
+  
+  /* UI Elements */
+  --border-light: rgba(42, 54, 49, 0.1);
+  --border-dark: rgba(247, 245, 240, 0.15);
+  --card-bg: #FFFFFF;
+  --card-shadow: 0 10px 40px rgba(42, 54, 49, 0.05);
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.4);
+}

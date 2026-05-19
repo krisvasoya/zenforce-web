@@ -1,0 +1,31 @@
+/* Smooth Transitions */
+a, button, .card {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Framer Motion takes care of scroll animations, but we can add some micro-interactions here */
+.hover-lift:hover {
+  transform: translateY(-8px);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 20px 40px rgba(141, 163, 153, 0.15);
+}
+
+.hover-glow-dark:hover {
+  box-shadow: 0 20px 40px rgba(0,0,0, 0.3);
+}
+
+/* Parallax backgrounds */
+.parallax-bg {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.parallax-bg img {
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+}
